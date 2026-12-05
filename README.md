@@ -1,6 +1,6 @@
 # Stelzer
 
-*Four-style text serif in the Plantin tradition, via Splentinex. Early release, v1.000.*
+*Four-style text serif in the Plantin tradition, via Splentinex. Version 1.100.*
 
 ![Stelzer in Regular, Italic, Bold and Bold Italic](specimen.png)
 
@@ -8,33 +8,41 @@ Full specimen: [Stelzer-Specimen.pdf](Stelzer-Specimen.pdf)
 
 ## What it is
 
-Stelzer is a face for ordinary prose with a large x-height and compact proportions. It is an
-experimental modification of Splentinex that tightens the fit, lengthens the ascenders and
-descenders, steadies the contrast and makes other small refinements.
+Stelzer is a face for ordinary prose with a generous x-height and compact proportions. It is a
+measured, structure-preserving modification of Splentinex that tightens the fit, lengthens the
+ascenders and descenders, steadies contrast, balances figures and solves pairwise spacing across
+all four styles without redrawing outlines by hand.
 
 ## Lineage
 
-> Gros Cicero (Granjon, 1569) → Monotype Plantin 110 (Pierpont and Fritz Stelzer, 1913) →
-> Splentino (Ben Byram-Wigfield for Steinberg, 2025) → Splentinex (Daniel Benjamin Miller,
-> 2025) → Stelzer (2026)
+> Gros Cicero (Granjon, 1569) › Monotype Plantin 110 (Pierpont and Fritz Stelzer, 1913) ›
+> Splentino (Ben Byram-Wigfield for Steinberg, 2025) › Splentinex (Daniel Benjamin Miller,
+> 2025) › Stelzer (2026)
 
 The name honours Fritz Stelzer, Frank Hinman Pierpont's assistant at Monotype, who cut
 Plantin 110 under his direction in 1913.
 
 ## What changed from Splentinex
 
-Built by measured, mathematical transformations of Splentinex's outlines rather than by
-redrawing glyphs by hand.
+Built by measured, C¹-smooth mathematical transformations of Splentinex's outlines (preserving
+every contour point and smooth-node tangent across all four styles).
 
-- Larger x-height: 460 → 479 units (485 in Bold, 492 in Bold Italic), with taller ascenders,
-  deeper descenders and a tighter fit; word space 260 → 192.
-- Tuned contrast: lighter capital stems, heavier hairlines and crossbars, tighter spacing on
-  straight-sided letters.
-- Steeper italic: 16° → 19°.
-- Family fixes: one set of vertical metrics across all four styles with a 1.2 em default line
-  height, mark positioning in every style, a visible .notdef, a STAT table, stray control
-  characters and an empty Greek mu unmapped, kerning checked for collisions, and hinting for
-  both TTF and CFF.
+- **Balanced vertical proportions**: x-height raised from 460 to 480 in Regular, 487 in Italic
+  (optically aligned with Regular's round overshoots), 485 in Bold and 492 in Bold Italic, with
+  taller ascenders, deeper descenders, a tighter fit and a 192-unit word space.
+- **Tuned contrast & figures**: lighter capital stems, steadier hairlines and crossbars
+  (including de-slanted Bold Italic contrast), fuller proportional figures with scaled tabular
+  widths, and breathing room on en- and em-dashes.
+- **Steeper italic**: 16° → 19°, transformed in de-slanted space with tangent-preserving
+  anisotropic offsets.
+- **Class-based optical kerning & collision guard**: open-side capitals (`T V W Y F P A`),
+  baseline punctuation (`. ,`), round-to-round pairs, `f` + accented vowels, and italic
+  overhangs (`Qf`, `Qj`, `gf`, `Tb`, `h.`) audited across all ~650,000 glyph pairs and folded
+  into clean GPOS kerning classes.
+- **Family fixes**: unified 950 / −250 (1.2 em) vertical metrics across all four styles,
+  compiled `mark`/`mkmk` positioning, GDEF ligature carets, `Ĳ` (`U+0132`) added to Regular and
+  Bold for case-mapping parity, visible `.notdef`, `STAT` table, stray control characters and
+  empty Greek mu unmapped, and hinting for both TTF (`ttfautohint`) and CFF (`otfautohint`).
 
 ## What you get
 
@@ -44,14 +52,14 @@ redrawing glyphs by hand.
 | Formats      | otf/ (CFF) · ttf/ (hinted) · woff2/ (web)                           |
 | Coverage     | Latin: Western European, and most Central European (see Known gaps) |
 | Units per em | 1000                                                                |
-| Version      | 1.000                                                               |
+| Version      | 1.100                                                               |
 
 ## Features by style
 
 | Feature                                            | Regular | Italic | Bold | Bold Italic |
 |----------------------------------------------------|---------|--------|------|-------------|
-| Kerning                                            | ✓       | ✓      | ✓    | ✓           |
-| Ligatures — ff fi fl ffi ffl                       | ✓       | ✓      | ✓    | ✓           |
+| Kerning (class-based GPOS)                         | ✓       | ✓      | ✓    | ✓           |
+| Ligatures — ff fi fl ffi ffl (with carets)         | ✓       | ✓      | ✓    | ✓           |
 | Lining, oldstyle, proportional and tabular figures | ✓       | ✓      | ✓    | ✓           |
 | Fractions                                          | ✓       | —      | ✓    | —           |
 | Ordinals                                           | ✓       | ✓      | ✓    | —           |
@@ -62,8 +70,8 @@ redrawing glyphs by hand.
 ## Known gaps
 
 - Small caps and superior figures are Regular-only; fractions are Regular and Bold only.
-- Missing in every style: ẞ, Ĳ, Ģ ģ (Latvian), Ŋ ŋ, Ŀ ŀ, ĸ, ŉ, ſ and the micro sign µ.
-  Bold also lacks Ľ ľ and Ħ ħ.
+- Missing in every style: ẞ, Ģ ģ (Latvian), Ŋ ŋ, Ŀ ŀ, ĸ, ŉ, ſ and the micro sign µ.
+  Italic and Bold Italic lack Ĳ ĳ; Bold also lacks Ľ ľ, Ħ ħ and Ţ ţ.
 - Italic, Bold and Bold Italic have a smaller symbol set than Regular (no ¹ ² ³ ¤ ¬, among
   others).
 - Combining accents are encoded in the Regular only. Precomposed accented letters are in all
@@ -74,7 +82,7 @@ redrawing glyphs by hand.
 
 ### Desktop
 
-Download the zip from the latest Release, tagged v1.000, and install the OTFs, or the TTFs
+Download the zip from the latest Release, tagged `v1.100`, and install the OTFs, or the TTFs
 on Windows.
 
 ### Web
@@ -111,7 +119,7 @@ on Windows.
 otf/                  four styles, CFF outlines
 ttf/                  four styles, hinted
 woff2/                four styles, for the web
-specimen.png          the image above
-Stelzer-Specimen.pdf  full type specimen
+specimen.png          type specimen banner
+Stelzer-Specimen.pdf  six-page vector type specimen
 OFL.txt               the licence
 ```
