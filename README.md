@@ -1,6 +1,6 @@
 # Stelzer
 
-*Four-style text serif in the Plantin tradition, via Splentinex. Version 1.100.*
+*Four-style text serif in the Plantin tradition, via Splentinex. Version 1.200.*
 
 ![Stelzer in Regular, Italic, Bold and Bold Italic](specimen.png)
 
@@ -27,21 +27,27 @@ Plantin 110 under his direction in 1913.
 Built by measured, C¹-smooth mathematical transformations of Splentinex's outlines (preserving
 every contour point and smooth-node tangent across all four styles).
 
-- **Balanced vertical proportions**: x-height raised from 460 to 480 in Regular, 487 in Italic
-  (optically aligned with Regular's round overshoots), 485 in Bold and 492 in Bold Italic, with
-  taller ascenders, deeper descenders, a tighter fit and a 192-unit word space.
+- **Balanced vertical proportions**: x-height raised from 460 to 482 in Regular, 491 in Italic
+  (optically aligned with Regular's round overshoots), 488 in Bold and 497 in Bold Italic, with
+  taller ascenders, deeper descenders, a tighter fit and a 184-unit word space.
+- **Contour-based optical spacing**: per-glyph sidebearings solved directly from transformed
+  de-slanted contours by optical white-space area (equalizing straight stems, round bowls,
+  semi-curved, and diagonal rhythm across all four styles and propagating cleanly to accented
+  derivatives and composites).
 - **Tuned contrast & figures**: lighter capital stems, steadier hairlines and crossbars
   (including de-slanted Bold Italic contrast), fuller proportional figures with scaled tabular
-  widths, and breathing room on en- and em-dashes.
-- **Steeper italic**: 16° → 19°, transformed in de-slanted space with tangent-preserving
+  widths, collision-free oldstyle figures (`onum`), and breathing room on en- and em-dashes.
+- **Steeper italic**: 16° → 19.4°, transformed in de-slanted space with tangent-preserving
   anisotropic offsets.
-- **Class-based optical kerning & collision guard**: open-side capitals (`T V W Y F P A`),
-  baseline punctuation (`. ,`), round-to-round pairs, `f` + accented vowels, and italic
-  overhangs (`Qf`, `Qj`, `gf`, `Tb`, `h.`) audited across all ~650,000 glyph pairs and folded
-  into clean GPOS kerning classes.
-- **Family fixes**: unified 950 / −250 (1.2 em) vertical metrics across all four styles,
-  compiled `mark`/`mkmk` positioning, GDEF ligature carets, `Ĳ` (`U+0132`) added to Regular and
-  Bold for case-mapping parity, visible `.notdef`, `STAT` table, stray control characters and
+- **Class-based optical kerning & zero-collision guard**: open-side capitals (`T V W Y F P A`),
+  lowercase optical pairs (`r v w y k`), baseline punctuation (`. ,`), round-to-round pairs,
+  Central European accented letters, `onum` figures, `Q.swsh` swashes, and italic overhangs
+  verified with exact 2D path intersection across ~650,000 glyph pairs and folded into clean
+  GPOS kerning classes.
+- **Family & OpenType fixes**: unified 950 / −250 (1.2 em) vertical metrics across all four
+  styles, compiled `mark`/`mkmk` positioning, GDEF ligature carets, complete `smcp` (including
+  ligature decompositions and accented small caps) plus `c2sc` All Small Caps in Regular, `Ĳ`
+  (`U+0132`) in Regular and Bold, visible `.notdef`, `STAT` table, stray control characters and
   empty Greek mu unmapped, and hinting for both TTF (`ttfautohint`) and CFF (`otfautohint`).
 
 ## What you get
@@ -52,7 +58,7 @@ every contour point and smooth-node tangent across all four styles).
 | Formats      | otf/ (CFF) · ttf/ (hinted) · woff2/ (web)                           |
 | Coverage     | Latin: Western European, and most Central European (see Known gaps) |
 | Units per em | 1000                                                                |
-| Version      | 1.100                                                               |
+| Version      | 1.200                                                               |
 
 ## Features by style
 
@@ -63,7 +69,7 @@ every contour point and smooth-node tangent across all four styles).
 | Lining, oldstyle, proportional and tabular figures | ✓       | ✓      | ✓    | ✓           |
 | Fractions                                          | ✓       | —      | ✓    | —           |
 | Ordinals                                           | ✓       | ✓      | ✓    | —           |
-| Small caps                                         | ✓       | —      | —    | —           |
+| Small caps (`smcp` & `c2sc`)                       | ✓       | —      | —    | —           |
 | Superior figures, digits 1–3                       | ✓       | —      | —    | —           |
 | Swashes — J Q                                      | —       | —      | —    | ✓           |
 
@@ -82,7 +88,7 @@ every contour point and smooth-node tangent across all four styles).
 
 ### Desktop
 
-Download the zip from the latest Release, tagged `v1.100`, and install the OTFs, or the TTFs
+Download the zip from the latest Release, tagged `v1.200`, and install the OTFs, or the TTFs
 on Windows.
 
 ### Web
